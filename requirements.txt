@@ -1,0 +1,2 @@
+# No dependencies — Python 3.10+ standard library only.
+# The demo runs offline with no API key and no model download.
